@@ -1,0 +1,5 @@
+{
+  "name": "Distributor Claim & Trade Promo Management",
+  "description": "Sistem manajemen klaim berjenjang untuk distributor minuman dengan alur approval 7 tahap, validasi peran otomatis, dan audit trail lengkap menggunakan teknologi React dan Gemini AI.",
+  "requestFramePermissions": []
+}
